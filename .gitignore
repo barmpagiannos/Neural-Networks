@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Downloaded datasets (MNIST, FashionMNIST)
+data/
+
+# Saved model weights
+*.pth
+*.pt
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+
+# Editor / IDE settings
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db
