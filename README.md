@@ -54,7 +54,6 @@ python 01_perceptron_and.py
 
 - `requirements.txt` — Απαραίτητες βιβλιοθήκες (`numpy`, `matplotlib`, `scikit-learn`, `torch`, `torchvision`).
 - `.gitignore` — Αγνοεί το εικονικό περιβάλλον (`.venv/`), τα cache αρχεία Python (`__pycache__/`), τα κατεβασμένα datasets (`data/`) και τα αποθηκευμένα βάρη μοντέλων (`*.pth`, `*.pt`).
-- `neural_networks.py` — Το αρχικό ενοποιημένο αρχείο που προέκυψε από το Google Colab.
 
 ## Σημειώσεις
 
